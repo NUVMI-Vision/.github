@@ -28,6 +28,24 @@ The development roadmap covers live video, recordings, camera management, geogra
 
 This diagram represents the intended logical architecture, not a verified deployment.
 
+## Explore the ecosystem
+
+Each layer has a distinct purpose. Follow the links in the table to explore the next logical connector. The flow is conceptual; the runtime integrations and availability are not verified.
+
+![Proposed ecosystem map](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/ecosystem-map.svg)
+
+| Layer | What it does | Next connector |
+|---|---|---|
+| <a name="experience"></a> Experience | Web, mobile and administration present the user's workflows and operational views. | [APIs](#apis) |
+| <a name="apis"></a> APIs | The gateway is the proposed boundary for requests and domain contracts; integrations connect authorized external systems. | [Services](#services) |
+| <a name="services"></a> Services | Video, analytics, alerts and notifications isolate particular product responsibilities. | [AI engines](#engines) or [outcomes](#outcomes) |
+| <a name="engines"></a> AI engines | Planned reusable AI processing for video analytics and related domains. | [Data](#data) |
+| <a name="data"></a> Data | Proposed organization of media, events and metadata; actual storage technology is pending inventory. | [Outcomes](#outcomes) |
+| <a name="outcomes"></a> Outcomes | Results return to authorized interfaces as operational views, alerts, reports or integrations. | [Experience](#experience) |
+| Reusable foundation | Design system, templates and libraries support consistent development across components. | [Experience](#experience) |
+| Platform | Infrastructure and automation support development and planned operations. | [Governance](#governance) |
+| <a name="governance"></a> Governance | Documentation records evidence, standards and decisions; NUVMI OS supports their evolution. | [Engineering principles](#engineering-principles) |
+
 ## Engineering principles
 
 - Versioned API contracts and technical documentation.

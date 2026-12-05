@@ -28,6 +28,24 @@ O plano de desenvolvimento contempla vídeo ao vivo, gravações, gerenciamento 
 
 O diagrama representa a arquitetura lógica pretendida, não uma implantação comprovada.
 
+## Explore o ecossistema
+
+Cada camada tem uma responsabilidade própria. Siga os links na coluna de próximo conector para entender como a plataforma se organiza. As conexões são conceituais; integração operacional e disponibilidade ainda não foram comprovadas.
+
+![Mapa proposto do ecossistema](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/ecosystem-map.pt-BR.svg)
+
+| Camada | O que faz | Próximo conector |
+|---|---|---|
+| <a name="experiencia"></a> Experiência | Web, mobile e administração apresentam os fluxos e a visão operacional do usuário. | [APIs](#apis) |
+| <a name="apis"></a> APIs | O gateway é a fronteira proposta para requisições e contratos; integrações conectam sistemas externos autorizados. | [Serviços](#servicos) |
+| <a name="servicos"></a> Serviços | Vídeo, analíticos, alertas e notificações separam responsabilidades do produto. | [Engines de IA](#engines) ou [Resultados](#resultados) |
+| <a name="engines"></a> Engines de IA | Processamento de IA reutilizável previsto para analíticos de vídeo e outros domínios. | [Dados](#dados) |
+| <a name="dados"></a> Dados | Organização proposta de mídia, eventos e metadados; tecnologias de persistência pendentes de inventário. | [Resultados](#resultados) |
+| <a name="resultados"></a> Resultados | Resultados retornam às interfaces autorizadas como painéis, alertas, relatórios ou integrações. | [Experiência](#experiencia) |
+| Base reutilizável | Design system, templates e bibliotecas padronizam o desenvolvimento. | [Experiência](#experiencia) |
+| Plataforma | Infraestrutura e automação apoiam o desenvolvimento e as operações previstas. | [Governança](#governanca) |
+| <a name="governanca"></a> Governança | Documentação registra evidências, padrões e decisões; NUVMI OS apoia sua evolução. | [Princípios de engenharia](#princípios-de-engenharia) |
+
 ## Princípios de engenharia
 
 - Contratos de API e documentação versionados.
