@@ -8,6 +8,8 @@
 
 # NUVMI Vision
 
+![NUVMI Vision — Development / Desenvolvimento](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/development-status.svg)
+
 **Videomonitoramento inteligente em nuvem**
 
 [Site oficial](https://nuvmi.vision/) · [English](https://github.com/NUVMI-Vision/.github/blob/main/profile/README.md)
@@ -51,3 +53,5 @@ Em desenvolvimento. A disponibilidade das funcionalidades deve ser confirmada na
 ---
 
 © 2026 NUVMI Vision · [nuvmi.vision](https://nuvmi.vision/)
+
+[Visual documentation standard / Padrão visual](https://github.com/NUVMI-Vision/.github/blob/main/VISUAL-STANDARD.md) · [README template](https://github.com/NUVMI-Vision/.github/blob/main/README-TEMPLATE.md)
