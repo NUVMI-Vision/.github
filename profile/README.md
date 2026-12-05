@@ -2,13 +2,7 @@
   <a href="https://nuvmi.vision/"><img src="https://nuvmi.vision/assets/nuvmi-original-cloud.png" width="86" alt="NUVMI Vision"></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/banner.svg" alt="NUVMI Vision — Inteligência para ver. Clareza para agir." width="100%">
-</p>
-
 # NUVMI Vision
-
-![NUVMI Vision — Development / Desenvolvimento](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/development-status.svg)
 
 **Intelligent cloud video monitoring**
 
@@ -16,17 +10,21 @@
 
 NUVMI Vision is a cloud video monitoring platform designed to bring video management, artificial intelligence, security operations and integrations into a unified ecosystem.
 
+## 🧭 Interactive NIVS dashboard
+
+**[▶ Open NIVS dashboard — GitHub Pages](https://nuvmi-vision.github.io/.github/)**
+
+Web presentation with clickable cards, section navigation and public status. GitHub READMEs provide static content and links; the interactive visual interface runs on GitHub Pages.
+
+**Phase:** Development · **Functional progress:** Not measured. Private repositories and internal details are not included.
+
 ## Product scope
 
 The development roadmap covers live video, recordings, camera management, geographic monitoring, video analytics, OCR/LPR, object detection, alerts, incident management, reporting and administration. Availability varies by module; this roadmap is not a statement of production readiness.
 
 ## Architecture direction
 
-![Proposed architecture](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.svg)
-
-[Interactive architecture — download HTML and open in browser](https://github.com/NUVMI-Vision/.github/blob/main/docs/architecture.html)
-
-The README preview is static; individual blocks are clickable in the HTML document.
+[Explore conceptual architecture in NIVS](https://nuvmi-vision.github.io/.github/#arquitetura)
 
 Public profile: blocks link to the institutional website; private destinations are omitted.
 
@@ -35,8 +33,6 @@ This diagram represents the intended logical architecture, not a verified deploy
 ## Explore the ecosystem
 
 Each layer has a distinct purpose. Follow the links in the table to explore the next logical connector. The flow is conceptual; the runtime integrations and availability are not verified.
-
-![Proposed ecosystem map](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/ecosystem-map.svg)
 
 | Layer | What it does | Next connector |
 |---|---|---|
