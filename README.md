@@ -21,12 +21,10 @@
 > O inventário técnico interno permanece em repositórios privados. Não publicar nomes, rotas ou dados internos aqui. Progresso funcional: **não aferido**.
 
 
-![NUVMI Vision — Development / Desenvolvimento](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/development-status.svg)
 Official public profile of NUVMI Vision.
 
 [Explore the ecosystem (English)](profile/README.md#explore-the-ecosystem) · [Explore o ecossistema (Português)](profile/README.pt-BR.md#explore-o-ecossistema)
 
-![Mapa do ecossistema — arquitetura proposta](assets/ecosystem-map.pt-BR.svg)
 
 Visão pública por camada; documentação interna e detalhes de infraestrutura permanecem restritos.
 
