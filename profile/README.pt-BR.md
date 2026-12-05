@@ -22,16 +22,9 @@ O plano de desenvolvimento contempla vídeo ao vivo, gravações, gerenciamento 
 
 ## Arquitetura proposta
 
-```mermaid
-flowchart TD
-  A[Web / Mobile / Administração] --> B[API Gateway]
-  B --> C[Serviços de vídeo e dispositivos]
-  B --> D[Analíticos e alertas]
-  B --> E[Integrações e notificações]
-  D --> F[Engines de IA]
-  C --> G[Armazenamento de dados e mídia]
-  F --> G
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.pt-BR.svg" width="100%" alt="Arquitetura proposta: interfaces web, mobile e administração; API Gateway; serviços; IA; armazenamento">
+</p>
 
 O diagrama representa a arquitetura lógica pretendida, não uma implantação comprovada.
 
