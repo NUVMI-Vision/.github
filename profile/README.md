@@ -22,16 +22,9 @@ The development roadmap covers live video, recordings, camera management, geogra
 
 ## Architecture direction
 
-```mermaid
-flowchart TD
-  A[Web / Mobile / Administration] --> B[API Gateway]
-  B --> C[Video and device services]
-  B --> D[Analytics and alerts]
-  B --> E[Integrations and notifications]
-  D --> F[AI engines]
-  C --> G[Data and media storage]
-  F --> G
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.svg" width="100%" alt="Proposed architecture: web, mobile and administration; API Gateway; services; AI; storage">
+</p>
 
 This diagram represents the intended logical architecture, not a verified deployment.
 
