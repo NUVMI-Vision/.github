@@ -22,9 +22,9 @@ The development roadmap covers live video, recordings, camera management, geogra
 
 ## Architecture direction
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.svg" width="100%" alt="Proposed architecture: web, mobile and administration; API Gateway; services; AI; storage">
-</p>
+<table><tr><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Web</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Mobile</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Administration</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟦 <a href="https://nuvmi.vision/"><strong>API Gateway</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Video and devices</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Analytics and alerts</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Integrations and notifications</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟣 <a href="https://nuvmi.vision/"><strong>AI engines</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">⚪ <a href="https://nuvmi.vision/"><strong>Data and media storage</strong></a></td></tr></table>
+
+Public profile: blocks link to the institutional website; private destinations are omitted.
 
 This diagram represents the intended logical architecture, not a verified deployment.
 
