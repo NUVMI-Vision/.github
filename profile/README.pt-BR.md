@@ -22,7 +22,11 @@ O plano de desenvolvimento contempla vídeo ao vivo, gravações, gerenciamento 
 
 ## Arquitetura proposta
 
-<table><tr><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Web</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Mobile</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Administração</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟦 <a href="https://nuvmi.vision/"><strong>API Gateway</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Vídeo e dispositivos</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Analíticos e alertas</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Integrações e notificações</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟣 <a href="https://nuvmi.vision/"><strong>Engines de IA</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">⚪ <a href="https://nuvmi.vision/"><strong>Armazenamento de dados e mídia</strong></a></td></tr></table>
+![Arquitetura proposta](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.pt-BR.svg)
+
+[Arquitetura interativa — baixar HTML e abrir no navegador](https://github.com/NUVMI-Vision/.github/blob/main/docs/architecture.pt-BR.html)
+
+A prévia no README é estática; os blocos individuais são clicáveis no documento HTML.
 
 Perfil público: os blocos apontam ao site institucional; destinos privados são omitidos.
 
