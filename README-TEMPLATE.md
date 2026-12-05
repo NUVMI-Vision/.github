@@ -6,9 +6,9 @@
 Descrição e escopo.
 
 ## Arquitetura proposta
-![Arquitetura proposta](docs/assets/architecture.svg)
+<table><tr><td align="center"><a href="#objetivo">Entrada</a></td></tr><tr><td align="center">↓</td></tr><tr><td align="center"><a href="#status-e-progresso">Componente</a></td></tr></table>
 
-Criar SVG local específico do componente conforme o padrão visual; indicar a natureza proposta e fornecer descrição textual.
+Substituir os destinos de exemplo por links reais de documentação e repositórios autorizados.
 
 ## Status e progresso
 | Capacidade | Status | Evidência |
