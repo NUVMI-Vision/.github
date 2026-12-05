@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">NUVMI Vision</title>
+  <desc id="desc">Inteligência para ver. Clareza para agir.</desc>
+  <rect width="1200" height="240" rx="28" fill="#14201f"/>
+  <path d="M866 0H1172Q1200 0 1200 28V212Q1200 240 1172 240H998Z" fill="#00776b"/>
+  <path d="M1010 30v180M1070 30v180M1130 30v180M970 60h200M970 120h200M970 180h200" stroke="#f4f1e8" stroke-opacity=".18" fill="none" stroke-width="2"/>
+  <rect x="64" y="50" width="64" height="6" rx="3" fill="#00776b"/>
+  <g fill="#f4f1e8" font-family="Arial,Helvetica,sans-serif">
+    <text x="64" y="119" font-size="58" font-weight="700" letter-spacing="1">NUVMI VISION</text>
+    <text x="66" y="164" font-size="25" font-weight="400">Inteligência para ver. Clareza para agir.</text>
+    <text x="66" y="201" font-size="15" letter-spacing="2" opacity=".8">NUVMI.VISION</text>
+  </g>
+</svg>
