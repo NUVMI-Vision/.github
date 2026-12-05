@@ -2,13 +2,7 @@
   <a href="https://nuvmi.vision/"><img src="https://nuvmi.vision/assets/nuvmi-original-cloud.png" width="86" alt="NUVMI Vision"></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/banner.svg" alt="NUVMI Vision — Inteligência para ver. Clareza para agir." width="100%">
-</p>
-
 # NUVMI Vision
-
-![NUVMI Vision — Development / Desenvolvimento](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/development-status.svg)
 
 **Videomonitoramento inteligente em nuvem**
 
@@ -16,17 +10,21 @@
 
 A NUVMI Vision é uma plataforma de videomonitoramento em nuvem concebida para integrar gerenciamento de vídeo, inteligência artificial, operações de segurança e integrações em um ecossistema unificado.
 
+## 🧭 Painel NIVS interativo
+
+**[▶ Abrir dashboard NIVS — GitHub Pages](https://nuvmi-vision.github.io/.github/)**
+
+Visualização web com cartões clicáveis, navegação por seções e status público. O README do GitHub mostra conteúdo estático e links; os controles visuais funcionam no GitHub Pages.
+
+**Etapa:** Desenvolvimento · **Progresso funcional:** Não aferido. O site público não apresenta repositórios ou detalhes internos.
+
 ## Escopo do produto
 
 O plano de desenvolvimento contempla vídeo ao vivo, gravações, gerenciamento de câmeras, mapas, analíticos de vídeo, OCR/LPR, detecção de objetos, alertas, ocorrências, relatórios e administração. A disponibilidade varia por módulo.
 
 ## Arquitetura proposta
 
-![Arquitetura proposta](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.pt-BR.svg)
-
-[Arquitetura interativa — baixar HTML e abrir no navegador](https://github.com/NUVMI-Vision/.github/blob/main/docs/architecture.pt-BR.html)
-
-A prévia no README é estática; os blocos individuais são clicáveis no documento HTML.
+[Explorar arquitetura conceitual no NIVS](https://nuvmi-vision.github.io/.github/#arquitetura)
 
 Perfil público: os blocos apontam ao site institucional; destinos privados são omitidos.
 
@@ -35,8 +33,6 @@ O diagrama representa a arquitetura lógica pretendida, não uma implantação c
 ## Explore o ecossistema
 
 Cada camada tem uma responsabilidade própria. Siga os links na coluna de próximo conector para entender como a plataforma se organiza. As conexões são conceituais; integração operacional e disponibilidade ainda não foram comprovadas.
-
-![Mapa proposto do ecossistema](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/ecosystem-map.pt-BR.svg)
 
 | Camada | O que faz | Próximo conector |
 |---|---|---|
