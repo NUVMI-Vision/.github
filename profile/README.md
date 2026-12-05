@@ -22,7 +22,11 @@ The development roadmap covers live video, recordings, camera management, geogra
 
 ## Architecture direction
 
-<table><tr><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Web</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Mobile</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Administration</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟦 <a href="https://nuvmi.vision/"><strong>API Gateway</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Video and devices</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Analytics and alerts</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Integrations and notifications</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟣 <a href="https://nuvmi.vision/"><strong>AI engines</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">⚪ <a href="https://nuvmi.vision/"><strong>Data and media storage</strong></a></td></tr></table>
+![Proposed architecture](https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.svg)
+
+[Interactive architecture — download HTML and open in browser](https://github.com/NUVMI-Vision/.github/blob/main/docs/architecture.html)
+
+The README preview is static; individual blocks are clickable in the HTML document.
 
 Public profile: blocks link to the institutional website; private destinations are omitted.
 
