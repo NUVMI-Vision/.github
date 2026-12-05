@@ -5,7 +5,7 @@ Aplicável a todos os repositórios, documentação, relatórios, diagramas e at
 ## Identidade
 - Fundo dos painéis #171b23; borda #394250; texto #f4f6fb.
 - Verde #22c55e: comprovado/concluído; azul #4d82ec: desenvolvimento; amarelo #eab83f: pendência; vermelho #ef5350: bloqueio; cinza #64748b: não aferido.
-- Usar SVG estático versionado para cartões, anéis e barras; Mermaid nativo para arquitetura e fluxos; Markdown para tabelas e links. Não depender de JavaScript, serviços externos de badges ou plugins.
+- Usar SVG estático versionado para cartões, anéis e barras; SVG personalizado em blocos escuros para arquitetura e fluxos principais; Mermaid apenas como fonte técnica complementar; Markdown para tabelas e links. Não depender de JavaScript, serviços externos de badges ou plugins.
 - Todo gráfico deve ter alternativa textual. Não usar apenas cor para comunicar status.
 
 ## Estrutura mínima
@@ -23,3 +23,6 @@ Preservar conteúdo existente, contratos e links. Manter documentação junto da
 
 ## Template
 [Modelo de README](README-TEMPLATE.md)
+
+## Arquitetura visual obrigatória
+Cada README deve apresentar SVG local, específico do componente, com blocos arredondados, conexões explícitas, cores por camada e legenda de arquitetura proposta. Evitar diagramas Mermaid genéricos como apresentação principal. Não representar integrações como implantadas sem evidência.
