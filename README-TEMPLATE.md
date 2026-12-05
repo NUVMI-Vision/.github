@@ -6,9 +6,11 @@
 Descrição e escopo.
 
 ## Arquitetura proposta
-<table><tr><td align="center"><a href="#objetivo">Entrada</a></td></tr><tr><td align="center">↓</td></tr><tr><td align="center"><a href="#status-e-progresso">Componente</a></td></tr></table>
+![Arquitetura proposta](docs/assets/architecture.svg)
 
-Substituir os destinos de exemplo por links reais de documentação e repositórios autorizados.
+[Arquitetura interativa — baixar HTML e abrir no navegador](docs/architecture.html)
+
+Preservar o desenho original no HTML com SVG inline e links individuais autorizados. A prévia no README é estática.
 
 ## Status e progresso
 | Capacidade | Status | Evidência |
