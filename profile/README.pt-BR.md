@@ -10,13 +10,17 @@
 
 A NUVMI Vision é uma plataforma de videomonitoramento em nuvem concebida para integrar gerenciamento de vídeo, inteligência artificial, operações de segurança e integrações em um ecossistema unificado.
 
-## 🧭 Painel NIVS interativo
+## NIVS — Navegação visual interativa
 
-**[▶ Abrir dashboard NIVS — GitHub Pages](https://nuvmi-vision.github.io/.github/)**
+| **▦ NUVMI VISION · INTERACTIVE VISUAL STANDARD** |
+| :---: |
+| **[🔷 Arquitetura interativa](https://nuvmi-vision.github.io/.github/#arquitetura)** · **[🟩 Status operacional](https://nuvmi-vision.github.io/.github/#status)** |
+| **[🟪 Indicadores de progresso](https://nuvmi-vision.github.io/.github/#progresso)** · **[🔵 Fluxogramas navegáveis](https://nuvmi-vision.github.io/.github/#fluxo)** |
+| **[🟢 Explorador com busca e filtros](https://nuvmi-vision.github.io/.github/#explorador)** · **[⚙️ Ações clicáveis](https://nuvmi-vision.github.io/.github/#acoes)** |
 
-Visualização web com cartões clicáveis, navegação por seções e status público. O README do GitHub mostra conteúdo estático e links; os controles visuais funcionam no GitHub Pages.
+**[▶ ABRIR PAINEL NIVS COMPLETO — GITHUB PAGES](https://nuvmi-vision.github.io/.github/)**
 
-**Etapa:** Desenvolvimento · **Progresso funcional:** Não aferido. O site público não apresenta repositórios ou detalhes internos.
+A interface web oferece busca, expansão, navegação e abas clicáveis. A prévia do perfil no GitHub oferece links diretos; não executa JavaScript.
 
 ## Escopo do produto
 
