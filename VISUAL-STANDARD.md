@@ -5,7 +5,7 @@ Aplicável a todos os repositórios, documentação, relatórios, diagramas e at
 ## Identidade
 - Fundo dos painéis #171b23; borda #394250; texto #f4f6fb.
 - Verde #22c55e: comprovado/concluído; azul #4d82ec: desenvolvimento; amarelo #eab83f: pendência; vermelho #ef5350: bloqueio; cinza #64748b: não aferido.
-- Usar SVG estático versionado para cartões, anéis e barras; HTML nativo com tabelas, blocos e links para arquitetura e fluxos principais; Mermaid apenas como fonte técnica complementar; Markdown para tabelas e links. Não depender de JavaScript, serviços externos de badges ou plugins.
+- Usar SVG estático versionado para cartões, anéis e barras; SVG original como prévia e SVG inline em HTML com links individuais para arquitetura e fluxos principais; Mermaid apenas como fonte técnica complementar; Markdown para tabelas e links. Não depender de JavaScript, serviços externos de badges ou plugins.
 - Todo gráfico deve ter alternativa textual. Não usar apenas cor para comunicar status.
 
 ## Estrutura mínima
@@ -25,4 +25,4 @@ Preservar conteúdo existente, contratos e links. Manter documentação junto da
 [Modelo de README](README-TEMPLATE.md)
 
 ## Arquitetura visual obrigatória
-Cada README deve apresentar arquitetura em HTML nativo do GitHub, com células clicáveis, links relevantes, conexões explícitas e legenda de arquitetura proposta. Não usar SVG estático como arquitetura principal. CSS personalizado e JavaScript não são suportados no README. Preservar SVG apenas como recurso histórico ou gráfico de status sem navegação. Links internos privados devem permanecer na documentação privada. Não representar integrações como implantadas sem evidência.
+Cada README deve preservar o desenho SVG original e oferecer uma versão HTML com SVG inline, mantendo exatamente cores, dimensões, blocos e setas. Cada bloco navegável deve usar um elemento SVG <a href> com destino autorizado, foco por teclado e destaque visual. Não substituir o desenho por tabelas HTML. O README exibe a prévia estática; o HTML deve ser aberto como documento local ou em hospedagem autorizada. Não publicar links privados em páginas públicas. Não declarar hospedagem ou validação visual sem evidência. Não exigir JavaScript. Este é o padrão principal para todos os projetos NUVMI.
