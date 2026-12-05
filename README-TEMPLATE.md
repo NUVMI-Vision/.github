@@ -6,13 +6,9 @@
 Descrição e escopo.
 
 ## Arquitetura proposta
-```mermaid
-flowchart TD
- A[Entrada] --> B[Componente]
- B --> C[Saída]
- classDef dev fill:#1d4e89,stroke:#4d82ec,color:#fff
- class B dev
-```
+![Arquitetura proposta](docs/assets/architecture.svg)
+
+Criar SVG local específico do componente conforme o padrão visual; indicar a natureza proposta e fornecer descrição textual.
 
 ## Status e progresso
 | Capacidade | Status | Evidência |
