@@ -22,9 +22,9 @@ O plano de desenvolvimento contempla vídeo ao vivo, gravações, gerenciamento 
 
 ## Arquitetura proposta
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NUVMI-Vision/.github/main/assets/architecture.pt-BR.svg" width="100%" alt="Arquitetura proposta: interfaces web, mobile e administração; API Gateway; serviços; IA; armazenamento">
-</p>
+<table><tr><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Web</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Mobile</strong></a></td><td align="center" width="300">🔵 <a href="https://nuvmi.vision/"><strong>Administração</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟦 <a href="https://nuvmi.vision/"><strong>API Gateway</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Vídeo e dispositivos</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Analíticos e alertas</strong></a></td><td align="center">🟢 <a href="https://nuvmi.vision/"><strong>Integrações e notificações</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">🟣 <a href="https://nuvmi.vision/"><strong>Engines de IA</strong></a></td></tr><tr><td colspan="3" align="center">↓</td></tr><tr><td colspan="3" align="center">⚪ <a href="https://nuvmi.vision/"><strong>Armazenamento de dados e mídia</strong></a></td></tr></table>
+
+Perfil público: os blocos apontam ao site institucional; destinos privados são omitidos.
 
 O diagrama representa a arquitetura lógica pretendida, não uma implantação comprovada.
 
