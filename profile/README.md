@@ -2,7 +2,7 @@
   <a href="https://nuvmi.vision/"><img src="https://nuvmi.vision/assets/nuvmi-original-cloud.png" width="86" alt="NUVMI VISION official brand mark"></a>
 </p>
 
-<h1 align="center">NUVMI VISION</h1>
+# NUVMI VISION
 
 <p align="center"><strong>Intelligent cloud video surveillance</strong></p>
 
@@ -51,7 +51,7 @@ running in production, certified or homologated.
 | Functional progress | **Not measured** | No functional acceptance criteria defined yet | 2026-12-05 | [Visual standard](https://github.com/NUVMI-Vision/.github/blob/main/VISUAL-STANDARD.md) |
 | Capability categories with a public source | **16 / 16 (100 %)** | 16 categories defined in this table | 2026-12-05 | Capability table below |
 | Demo navigation surface | **20 entries in 6 groups** | 37 registered interface paths in the demo | 2026-12-05 | [Interactive demo](https://nuvmi.vision/demos/sistema.html) |
-| Reference denominator of the platform | **109 screens — coverage not measured** | Institutional reference, not verified against this demo | 2026-12-05 | [Platform](https://nuvmi.vision/plataforma.html) |
+| Reference denominator of the platform | **110 / 110 desktop · 111 / 111 mobile — coverage not measured** | Approved DEV reference, not verified against this demo | 2026-12-05 | [Platform](https://nuvmi.vision/plataforma.html) |
 | Public repositories confirmed | **1** (`.github`, public) | Anonymous organization API | 2026-12-05 | [NUVMI-Vision](https://github.com/NUVMI-Vision) |
 
 > **Reading the metric.** A percentage is `criteria proven / criteria defined × 100`. Where

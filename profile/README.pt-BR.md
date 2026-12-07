@@ -2,7 +2,7 @@
   <a href="https://nuvmi.vision/"><img src="https://nuvmi.vision/assets/nuvmi-original-cloud.png" width="86" alt="Marca oficial NUVMI VISION"></a>
 </p>
 
-<h1 align="center">NUVMI VISION</h1>
+# NUVMI VISION
 
 <p align="center"><strong>Videomonitoramento inteligente em nuvem</strong></p>
 
@@ -52,7 +52,7 @@ em produção, certificada ou homologada.
 | Progresso funcional | **Não aferido** | Nenhum critério de aceite funcional definido ainda | 2026-12-05 | [Padrão visual](https://github.com/NUVMI-Vision/.github/blob/main/VISUAL-STANDARD.md) |
 | Categorias de capacidade com fonte pública | **16 / 16 (100 %)** | 16 categorias definidas nesta tabela | 2026-12-05 | Tabela de capacidades abaixo |
 | Superfície de navegação da demonstração | **20 entradas em 6 grupos** | 37 caminhos de interface registrados na demonstração | 2026-12-05 | [Demonstração interativa](https://nuvmi.vision/demos/sistema.html) |
-| Denominador de referência da plataforma | **109 telas — cobertura não aferida** | Referência institucional, não verificada contra esta demonstração | 2026-12-05 | [Plataforma](https://nuvmi.vision/plataforma.html) |
+| Denominador de referência da plataforma | **110 / 110 desktop · 111 / 111 mobile — cobertura não aferida** | Referência DEV aprovada, não verificada contra esta demonstração | 2026-12-05 | [Plataforma](https://nuvmi.vision/plataforma.html) |
 | Repositórios públicos confirmados | **1** (`.github`, público) | API anônima da organização | 2026-12-05 | [NUVMI-Vision](https://github.com/NUVMI-Vision) |
 
 > **Como ler a métrica.** Um percentual é `critérios comprovados / critérios definidos ×
@@ -210,16 +210,17 @@ não são verificadas.
 |---|---|---|
 | <a name="experience"></a> Experiência | Web, mobile e administração apresentam os fluxos e as visões operacionais do usuário. | [APIs](#apis) |
 | <a name="apis"></a> APIs | O gateway é a fronteira proposta para requisições e contratos de domínio; integrações conectam sistemas externos autorizados. | [Serviços](#servicos) |
-| <a name="services"></a> Serviços | Vídeo, analíticos, alertas e notificações isolam responsabilidades de produto. | [Engines de IA](#engines) ou [Resultados](#resultados) |
+| <a name="services"></a><a name="servicos"></a> Serviços | Vídeo, analíticos, alertas e notificações isolam responsabilidades de produto. | [Engines de IA](#engines) ou [Resultados](#resultados) |
 | <a name="engines"></a> Engines de IA | Processamento de IA reutilizável previsto para analíticos de vídeo e domínios relacionados. | [Dados](#dados) |
-| <a name="data"></a> Dados | Organização proposta de mídia, eventos e metadados; a tecnologia real de persistência está pendente de inventário. | [Resultados](#resultados) |
-| <a name="outcomes"></a> Resultados | Resultados retornam às interfaces autorizadas como visões operacionais, alertas, relatórios ou integrações. | [Experiência](#experience) |
+| <a name="data"></a><a name="dados"></a> Dados | Organização proposta de mídia, eventos e metadados; a tecnologia real de persistência está pendente de inventário. | [Resultados](#resultados) |
+| <a name="outcomes"></a><a name="resultados"></a> Resultados | Resultados retornam às interfaces autorizadas como visões operacionais, alertas, relatórios ou integrações. | [Experiência](#experience) |
 | Base reutilizável | Design system, modelos e bibliotecas apoiam o desenvolvimento consistente entre componentes. | [Experiência](#experience) |
 | Plataforma | Infraestrutura e automação apoiam o desenvolvimento e as operações previstas. | [Governança](#governanca) |
-| <a name="governance"></a> Governança | A documentação registra evidências, padrões e decisões; o NUVMI OS apoia sua evolução. | [Princípios de engenharia](#principios-de-engenharia) |
+| <a name="governance"></a><a name="governanca"></a> Governança | A documentação registra evidências, padrões e decisões; o NUVMI OS apoia sua evolução. | [Princípios de engenharia](#principios-de-engenharia) |
 
 ---
 
+<a name="principios-de-engenharia"></a>
 ## Princípios de engenharia
 
 - Contratos de API e documentação técnica versionados.
